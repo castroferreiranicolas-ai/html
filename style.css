@@ -1,0 +1,103 @@
+body {
+    background: linear-gradient(135deg, #002654, #0055A4, #EF4135);
+    color: white;
+    font-family: "Nunito Sans", sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+main {
+    text-align: center;
+
+    max-width: 800px;
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    backdrop-filter: blur(8px);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+.passo {
+    display: none;
+    animation: aparecer 0.6s ease;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+img {
+    width: 100%;
+    max-width: 600px;
+
+    border-radius: 20px;
+
+    margin-bottom: 20px;
+
+    border: 4px solid white;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+button {
+    background: linear-gradient(
+        90deg,
+        #0055A4,
+        #EF4135
+    );
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 25px;
+
+    margin: 10px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

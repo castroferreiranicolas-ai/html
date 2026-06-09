@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap" rel="stylesheet">
+    <title>Estreia na Seleção Francesa</title>
+</head>
+<body>
+    <main>
+        <!-- INÍCIO -->
+        <div class="passo ativo" id="passo-0">
+            <img src="1.png" alt="Centro de Treinamento">
+            <p>A sede da Seleção Francesa em Clairefontaine está agitada. Você é um jovem talento recém-convocado e mal chegou quando o técnico Deschamps reúne o elenco. Um vazamento de informações táticas foi detectado antes da grande partida contra a Alemanha. A pressão é enorme.</p>
+            <button class="btn-proximo" data-proximo="1">Pedir para treinar separado</button>
+            <button class="btn-proximo" data-proximo="2">Integrar imediatamente com o grupo</button>
+        </div>
+
+        <!-- FUGA / ISOLAMENTO -->
+        <div class="passo" id="passo-1">
+            <p><img src="2.png" alt="treino sozinho"></p>
+            <p>Você pede para treinar separado para não atrapalhar o ritmo do time. Mas o clima fica estranho. No vestiário, duas vozes te abordam:</p>
+            <p><strong>Mbappé:</strong> “Ei, novato! Não se isola agora, a gente precisa de você!”</p>
+            <p><strong>Griezmann:</strong> “Às vezes é melhor observar primeiro...”</p>
+            <button class="btn-proximo" data-proximo="3">Seguir Mbappé</button>
+            <button class="btn-proximo" data-proximo="4">Seguir Griezmann</button>
+        </div>
+
+        <!-- INTEGRAÇÃO -->
+        <div class="passo" id="passo-2">
+            <img src="3.png" alt="treino seleção">
+            <p>Você entra de cabeça no treino coletivo. O ritmo é intenso. Deschamps se aproxima e diz: “Escolha seu caminho, garoto. O tempo é curto.”</p>
+            <button class="btn-proximo" data-proximo="5">Treinar ataque com os forwards</button>
+            <button class="btn-proximo" data-proximo="6">Estudar o plano tático no centro de análise</button>
+        </div>
+
+        <!-- MBAPPÉ -->
+        <div class="passo" id="passo-3">
+            <p>Mbappé te leva para um treino de velocidade e finalização. Ele te dá dicas valiosas, mas também te cobra intensidade. Vocês chegam a uma encruzilhada:</p>
+            <button class="btn-proximo" data-proximo="7">Focar na velocidade</button>
+            <button class="btn-proximo" data-proximo="8">Trabalhar jogadas ensaiadas</button>
+        </div>
+
+        <!-- GRIEZMANN -->
+        <div class="passo" id="passo-4">
+            <p>Griezmann te mostra vídeos dos adversários e revela que suspeita de alguém passando informações. Vocês encontram uma gravação suspeita...</p>
+            <button class="btn-proximo" data-proximo="9">Assistir à gravação</button>
+            <button class="btn-proximo" data-proximo="7">Ir para a sala tática</button>
+        </div>
+
+        <!-- ATAQUE -->
+        <div class="passo" id="passo-5">
+            <p>O treino de ataque é pesado. Mbappé e Dembélé te pressionam. Deschamps aparece e te dá uma escolha:</p>
+            <button class="btn-proximo" data-proximo="8">Arriscar jogadas individuais</button>
+            <button class="btn-proximo" data-proximo="9">Focar na coletividade</button>
+        </div>
+
+        <!-- ANÁLISE TÁTICA -->
+        <div class="passo" id="passo-6">
+            <p>No centro de análise, você descobre uma brecha no plano tático. Um membro da comissão técnica age de forma estranha...</p>
+            <button class="btn-proximo" data-proximo="10">Confrontar a pessoa suspeita</button>
+            <button class="btn-proximo" data-proximo="7">Voltar e contar para o capitão</button>
+        </div>
+
+        <!-- SALA TÁTICA -->
+        <div class="passo" id="passo-7">
+            <p>Na sala de análise tática, você descobre que o vazamento realmente aconteceu. Ainda dá tempo de corrigir o plano, mas a pressão aumenta.</p>
+            <button class="btn-proximo" data-proximo="8">Ajustar a tática e jogar</button>
+            <button class="btn-proximo" data-proximo="9">Expor o possível traidor</button>
+        </div>
+
+        <!-- FINAL BOM -->
+        <div class="passo" id="passo-8">
+            <p><img src="vitoria.png" alt="vitória frança"></p>
+            <p>Você brilha na partida! Com suas escolhas certas, a França vence a Alemanha com autoridade. Deschamps te elogia publicamente. Você se torna titular. <strong>FIM ÉPICO</strong></p>
+        </div>
+
+        <!-- FINAL NEUTRO -->
+        <div class="passo" id="passo-9">
+            <p><img src="empate.png" alt="empate"></p>
+            <p>Você ajudou a salvar parte do plano, mas o vazamento custou caro. A França empata o jogo. Você teve uma boa estreia, mas ainda tem muito a provar. <strong>FIM NEUTRO</strong></p>
+        </div>
+
+        <!-- FINAL RUIM -->
+        <div class="passo" id="passo-10">
+            <p><img src="derrota.png" alt="derrota"></p>
+            <p>Você confronta a pessoa errada na hora errada. O time fica desestabilizado e perde a partida. Sua estreia vira um pesadelo. <strong>FIM RUIM</strong></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
